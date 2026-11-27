@@ -1,0 +1,5 @@
+# Local secrets and environment files
+supabase_config.local.php
+.env
+.env.*
+!.env.example
